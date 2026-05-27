@@ -6,7 +6,7 @@ st.title("🏟️ Historical Data Explorer")
 
 @st.cache_data
 def load_data():
-    path = "World+Cup"
+    path = "data"
     return {
         "world_cups": pd.read_csv(f"{path}/world_cups.csv"),
         "world_cup_matches": pd.read_csv(f"{path}/world_cup_matches.csv"),

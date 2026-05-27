@@ -5,7 +5,7 @@ st.title("⚔️ Head to Head Analysis")
 
 @st.cache_data
 def load_matches():
-    return pd.read_csv("World+Cup/world_cup_matches.csv")
+    return pd.read_csv("data/world_cup_matches.csv")
 
 df = load_matches()
 teams = sorted(set(df["Home Team"]) | set(df["Away Team"]))
